@@ -1,10 +1,4 @@
-# ===============================
-# RAG LOCAL 100 % GRATIS
-# ===============================
 
-# ===============================
-# DOCUMENT LOADING
-# ===============================
 from langchain_community.document_loaders import TextLoader
 
 
