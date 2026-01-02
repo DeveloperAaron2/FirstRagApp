@@ -1,0 +1,2 @@
+# FirstRagApp
+First Rag Aplication
